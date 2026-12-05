@@ -21,7 +21,8 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '26'
-
+      - name: Compilar o projeto
+        run: mvn -B compile
 # git checkout main
 # git pull origin main
 # git chekcout -b feature/workflow-build-aplicacao
