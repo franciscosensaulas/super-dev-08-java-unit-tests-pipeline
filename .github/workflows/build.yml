@@ -22,6 +22,7 @@ jobs:
           distribution: 'temurin'
           java-version: '26'
       - name: Compilar o projeto
+        working-directory: ./ecommerce-testes
         run: mvn -B compile
 # git checkout main
 # git pull origin main
